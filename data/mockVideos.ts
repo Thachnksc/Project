@@ -1,0 +1,103 @@
+import { Video } from "@/types/video";
+
+export const mockVideos: Video[] = [
+  {
+    id: 1,
+    videoUrl: "https://www.w3schools.com/html/mov_bbb.mp4",
+    authorName: "nature_explorer",
+    authorAvatar: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80",
+    description: "Big Buck Bunny kể câu chuyện về một con thỏ khổng lồ với trái tim lớn hơn mình. #bigbuckbunny #trailer",
+    likesCount: 2,
+    commentsCount: 3,
+    sharesCount: 1045,
+    comments: [
+      {
+        id: 1,
+        userName: "minh_hieu99",
+        avatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&auto=format&fit=crop&q=80",
+        text: "Nice cartoon",
+        time: "2 giờ trước",
+      },
+      {
+        id: 2,
+        userName: "forest_walker",
+        avatar: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&auto=format&fit=crop&q=80",
+        text: "Phim hoạt hình tuyệt đẹp và cốt truyện hài hước! Big Buck Bunny kết hợp một cách tài tình giữa hài kịch và vẻ đẹp hình ảnh. Tôi đặc biệt yêu thích cái kết – một ví dụ hoàn hảo về sự trả thù kinh điển trong phim hoạt hình!",
+        time: "4 giờ trước",
+      },
+      {
+        id: 3,
+        userName: "green_thumb",
+        avatar: "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=100&auto=format&fit=crop&q=80",
+        text: "Một bộ phim hoạt hình thú vị và ấn tượng. Phim hoạt hình dành cho trẻ em có thể dạy chúng ta về cuộc sống.",
+        time: "1 ngày trước",
+      },
+    ],
+  },
+  {
+    id: 2,
+    videoUrl: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/friday.mp4",
+    authorName: "cyberpunk_vibes",
+    authorAvatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+    description: "Xem một bộ phim cũ cuối tuần. Có ai cũng thích cảm giác này không? #cool #Chill",
+    likesCount: 87,
+    commentsCount: 3,
+    sharesCount: 512,
+    comments: [
+      {
+        id: 1,
+        userName: "neon_dreamer",
+        avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&auto=format&fit=crop&q=80",
+        text: "Tên phim này là gì vậy?",
+        time: "30 phút trước",
+      },
+      {
+        id: 2,
+        userName: "city_nights",
+        avatar: "https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?w=100&auto=format&fit=crop&q=80",
+        text: "Mưa đêm + phim cũ = combo chill nhất trong cuối tuần. Thích cực!",
+        time: "3 giờ trước",
+      },
+      {
+        id: 3,
+        userName: "urban_vibes",
+        avatar: "https://images.unsplash.com/photo-1499996860823-5214fcc65f8f?w=100&auto=format&fit=crop&q=80",
+        text: "Phim hay quá trời ơi",
+        time: "6 giờ trước",
+      },
+    ],
+  },
+  {
+    id: 3,
+    videoUrl: "https://media.w3.org/2010/05/sintel/trailer.mp4",
+    authorName: "ocean_breeze",
+    authorAvatar: "https://images.unsplash.com/photo-1599566150163-29194dcaad36?w=150&auto=format&fit=crop&q=80",
+    description: "Sintel là một phim ngắn được sản xuất độc lập, do Blender Foundation khởi xướng nhằm mục đích cải tiến và kiểm chứng hơn nữa bộ phần mềm tạo mô hình 3D mã nguồn mở Blender. #ocean #beach #sunset",
+    likesCount: 100,
+    commentsCount: 3,
+    sharesCount: 3410,
+    comments: [
+      {
+        id: 1,
+        userName: "wave_rider",
+        avatar: "https://images.unsplash.com/photo-1607746882042-944635dfe10e?w=100&auto=format&fit=crop&q=80",
+        text: "Năm nay là năm 2026, và tôi thực sự được truyền cảm hứng bởi bộ phim hoạt hình tuyệt vời này...",
+        time: "15 phút trước",
+      },
+      {
+        id: 2,
+        userName: "sea_wanderer",
+        avatar: "https://images.unsplash.com/photo-1527980965255-d3b416303d12?w=100&auto=format&fit=crop&q=80",
+        text: "Tôi nhớ hồi còn học cấp hai, xem cái này và quyết định đây là thứ tôi muốn làm. Giờ đây, 15 năm sau và đang làm việc tại một hãng phim với tư cách là nghệ sĩ hiệu ứng hình ảnh, tôi vẫn thường xuyên xem lại nó để tìm cảm hứng. Phải nói là cộng đồng Blender thật tuyệt vời.",
+        time: "2 giờ trước",
+      },
+      {
+        id: 3,
+        userName: "travel_holic",
+        avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&auto=format&fit=crop&q=80",
+        text: "Tôi đến đây để học hoạt hình chứ không phải để bị suy sụp tinh thần.",
+        time: "1 ngày trước",
+      },
+    ],
+  },
+];
