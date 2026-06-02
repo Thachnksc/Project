@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Outfit, Inter } from "next/font/google";
 import "./globals.css";
+import Navbar from "@/components/Navbar";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -33,7 +34,12 @@ export default function RootLayout({
 }) {
   return (
     <html lang="vi" className={`${outfit.variable} ${inter.variable}`}>
-      <body>{children}</body>
+      <body>
+        <div className="layout-shell">
+          <Navbar />
+          <div className="layout-content">{children}</div>
+        </div>
+      </body>
     </html>
   );
 }
